@@ -1,8 +1,8 @@
-MIVICK WEBSITE — VERSION 1.8
+MIVICK WEBSITE — VERSION 1.9
 
-A cinematic, premium redesign inspired by high-end technology product launches.
+A refreshed, cinematic multi-page website with a lighter visual atmosphere, the original Mivick wordmark, refined motion, and an interactive hero graphic. All eight HTML pages are self-contained: the CSS, JavaScript, and official wordmark are embedded in each page.
 
-FILES
+PAGES
 - index.html (homepage)
 - about.html
 - approach.html
@@ -12,32 +12,30 @@ FILES
 - partnership.html
 - pricing.html
 
-DEPLOYMENT TO GITHUB PAGES
-1. Extract this ZIP file on your computer.
-2. Open the GitHub repository: https://github.com/DrRobuxic/mivick-website
+DEPLOY TO GITHUB PAGES
+1. Download and extract this ZIP.
+2. Open https://github.com/DrRobuxic/mivick-website
 3. Choose Add file > Upload files.
-4. Upload all eight HTML files from the extracted folder directly into the repository root.
-   Do not upload the ZIP itself and do not place the HTML files inside a subfolder.
-5. Commit the changes to the main branch.
-6. Wait for the Pages deployment in the Actions tab to finish successfully.
+4. Select all eight .html files from the extracted Version 1.9 folder. Upload them directly to the repository root (do not upload the ZIP and do not upload the enclosing folder).
+5. GitHub will show that files with matching names already exist. They will be replaced when you commit the upload.
+6. Commit directly to main and wait for the GitHub Pages workflow in Actions to finish successfully.
 
-The pages are intentionally self-contained. Each page includes its own CSS and JavaScript, so there are no separate asset folders to upload. Navigation uses relative links between the eight HTML files.
+The existing files are not deleted from Git history; the commit replaces the current live versions. Keep the older ZIP as a rollback copy.
 
-FUNCTIONALITY
-- Responsive navigation with mobile menu
-- Scroll progress indicator
-- Scroll reveal transitions (respects reduced-motion settings)
-- Internal links and section anchors
-- Email and phone links
-- Pricing contact links
+DESIGN & FUNCTIONALITY
+- Original Mivick wordmark retained as the actual image asset.
+- Lighter pearl, ice, and mint color system with deep navy sections for contrast.
+- Interactive animated canvas scene on the homepage, orbital motion, glass interface cards, ambient lighting, and scroll reveals.
+- Smooth page-to-page transition overlay, responsive navigation, and reduced-motion support.
+- All navigation and content links use relative .html paths.
+- Email and phone CTAs use mailto: and tel:.
+- Pricing is inquiry/invoice-led; no online checkout is represented.
 
-BUSINESS DETAILS RETAINED
-- Software: $500 one-time + $50/month
-- Duo: $1,000 one-time + $100/month (Best Value)
-- Ultra: $5,000 one-time + $500/month
-- Duo and Ultra are collaborative Mivick × ZaydDesigns engagements.
-- Software is a standalone Mivick engagement.
-- Billing is inquiry/invoice-led; no online checkout is represented.
-- Ongoing services are limited to the scope agreed in writing.
+BUSINESS DETAILS
+- Software: $500 one-time + $50/month. Standalone Mivick engagement.
+- Duo: $1,000 one-time + $100/month. Best Value. Mivick × ZaydsDesigns collaborative website + software engagement.
+- Ultra: $5,000 one-time + $500/month. Mivick × ZaydsDesigns collaborative engagement with defined ongoing management and improvement scope.
+- Monthly services are limited to the scope agreed in writing; new features and out-of-scope work are separately assessed.
+- Primary contact: alinoor@mivick.com | +1 (734) 853-7604
 
-Before publishing, review business details and pricing with the founders and a parent/guardian as appropriate.
+Review all business, pricing, and contractual terms with the founders and a parent/guardian as appropriate before publishing.
