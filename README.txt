@@ -1,41 +1,43 @@
-MIVICK — SELF-CONTAINED QUICK FIX
+MIVICK WEBSITE — VERSION 1.8
 
-WHY THIS VERSION IS DIFFERENT
-Every page now has its own embedded CSS, JavaScript, and logo image. The site no longer depends on an /assets folder loading correctly. If JavaScript is blocked, page content remains visible instead of being hidden by scroll-reveal effects.
+A cinematic, premium redesign inspired by high-end technology product launches.
 
-PAGES
-- index.html — Home
-- capabilities.html — Capabilities
-- partnership.html — Mivick × ZaydDesigns
-- pricing.html — Plans and pricing
-- leadership.html — Founders and leadership
-- about.html — About Mivick
-- approach.html — Our approach
-- contact.html — Contact
+FILES
+- index.html (homepage)
+- about.html
+- approach.html
+- capabilities.html
+- contact.html
+- leadership.html
+- partnership.html
+- pricing.html
 
-DEPLOY TO GITHUB PAGES
-1. Download and extract this ZIP.
-2. Open the extracted folder containing these HTML files.
-3. Upload ALL eight HTML files to the ROOT of the existing mivick-website GitHub repository.
-4. Replace the existing files with the same names.
-5. Commit to the main branch and wait for GitHub Pages to deploy.
+DEPLOYMENT TO GITHUB PAGES
+1. Extract this ZIP file on your computer.
+2. Open the GitHub repository: https://github.com/DrRobuxic/mivick-website
+3. Choose Add file > Upload files.
+4. Upload all eight HTML files from the extracted folder directly into the repository root.
+   Do not upload the ZIP itself and do not place the HTML files inside a subfolder.
+5. Commit the changes to the main branch.
+6. Wait for the Pages deployment in the Actions tab to finish successfully.
 
-IMPORTANT: Upload the eight HTML files directly to the repository root. Do not upload only the ZIP, and do not put the files inside an extra nested folder. No assets folder is required for this version.
+The pages are intentionally self-contained. Each page includes its own CSS and JavaScript, so there are no separate asset folders to upload. Navigation uses relative links between the eight HTML files.
 
 FUNCTIONALITY
-- All local page links were checked; no broken local destinations were found.
-- Main CTAs route to the relevant page.
-- FAQ accordions, mobile menu, scroll progress, and back-to-top controls are wired.
-- Motion effects progressively enhance the page; content stays visible if scripts do not run.
-- Reduced-motion preferences are respected.
+- Responsive navigation with mobile menu
+- Scroll progress indicator
+- Scroll reveal transitions (respects reduced-motion settings)
+- Internal links and section anchors
+- Email and phone links
+- Pricing contact links
 
-CONTACT
-Primary: alinoor@mivick.com
-Phone: +1 (734) 853-7604
+BUSINESS DETAILS RETAINED
+- Software: $500 one-time + $50/month
+- Duo: $1,000 one-time + $100/month (Best Value)
+- Ultra: $5,000 one-time + $500/month
+- Duo and Ultra are collaborative Mivick × ZaydDesigns engagements.
+- Software is a standalone Mivick engagement.
+- Billing is inquiry/invoice-led; no online checkout is represented.
+- Ongoing services are limited to the scope agreed in writing.
 
-PRICING SHOWN
-Software: $500 implementation + $50/month
-Duo: $1,000 implementation + $100/month (Best Value)
-Ultra: $5,000 implementation + $500/month
-
-Duo and Ultra are collaborative Mivick × ZaydDesigns engagements. Define deliverables, responsibilities, support scope, milestones, and third-party costs in the project agreement.
+Before publishing, review business details and pricing with the founders and a parent/guardian as appropriate.
