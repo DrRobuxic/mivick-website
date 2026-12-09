@@ -34,7 +34,6 @@
 @media(max-width:420px){.card-grid{grid-template-columns:1fr}.feature-card{min-height:0}.hero-scene{height:340px}.scene-card{width:130px}.scene-card.c2{right:0}.process-grid{grid-template-columns:1fr 1fr}.footer-grid{grid-template-columns:1fr 1fr}.footer-grid>div:first-child{grid-column:1/-1}}
 @media(prefers-reduced-motion:reduce){*,*:before,*:after{scroll-behavior:auto!important;animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}.reveal{opacity:1;transform:none}.cursor-glow{display:none}}
 @keyframes menuIn{from{opacity:0;transform:translateY(-8px)}to{opacity:1;transform:translateY(0)}}
-
 /* ================================================================
    MIVICK 1.10 — SIGNATURE MOTION SYSTEM
    Keeps the 1.9 visual identity; adds a consistent interaction layer.
@@ -52,7 +51,6 @@
 html{scroll-behavior:smooth;scroll-padding-top:104px}
 body{isolation:isolate}
 ::selection{background:rgba(58,198,177,.24);color:var(--ink,#102a3a)}
-
 /* Global scroll progress */
 .mx-scroll-progress{position:fixed;inset:0 0 auto;height:3px;z-index:10018;pointer-events:none;background:rgba(24,70,78,.06)}
 .mx-scroll-progress>i{display:block;width:100%;height:100%;transform:scaleX(0);transform-origin:left center;background:linear-gradient(90deg,#37bba9,#88ebd8,#b4f2e7);box-shadow:0 0 13px rgba(66,211,187,.45)}
@@ -79,7 +77,6 @@ body{isolation:isolate}
 @keyframes mx-loader-orbit{to{rotate:360deg}}
 @keyframes mx-loader-breathe{to{opacity:.55;transform:scale(1.18)}}
 @keyframes mx-loader-failsafe{to{opacity:0;visibility:hidden;pointer-events:none}}
-
 /* Cinematic cross-page curtain */
 .mx-page-transition{position:fixed;inset:0;z-index:10010;display:grid;place-items:center;pointer-events:none;visibility:hidden;clip-path:inset(100% 0 0 0);background:radial-gradient(ellipse at 50% 40%,rgba(46,151,145,.46),transparent 38%),linear-gradient(124deg,#071b29 0%,#0c3443 48%,#0b5b60 100%);transition:clip-path .68s var(--mx-ease),visibility .68s}
 .mx-page-transition:before,.mx-page-transition:after{content:"";position:absolute;inset:-35%;border:1px solid rgba(151,239,221,.13);border-radius:50%;transform:rotate(-28deg) scaleX(1.35);animation:mx-transition-orbit 10s linear infinite}
@@ -90,7 +87,6 @@ body{isolation:isolate}
 .mx-transition-inner img{width:145px;max-width:42vw;height:auto;border-radius:7px;box-shadow:0 18px 48px rgba(0,0,0,.23)}
 .mx-transition-label{color:rgba(221,250,244,.72);font:800 9px/1.4 Inter,Arial,sans-serif;letter-spacing:.24em;text-transform:uppercase}
 @keyframes mx-transition-orbit{to{transform:rotate(332deg) scaleX(1.35)}}
-
 /* Custom cursor — fine pointer devices only */
 .mx-cursor{position:fixed;inset:0;z-index:10040;pointer-events:none;display:none}
 .mx-cursor-part{position:fixed;left:-100px;top:-100px;pointer-events:none;will-change:transform;transform:translate3d(-100px,-100px,0) translate(-50%,-50%)}
@@ -109,7 +105,6 @@ body{isolation:isolate}
 /* Magnetic controls use the independent CSS translate property so the original button transforms remain intact. */
 .mx-magnetic{translate:var(--mx-mag-x,0px) var(--mx-mag-y,0px);transition:translate .34s var(--mx-ease),box-shadow .35s,background .35s}
 .mx-magnetic:focus-visible{translate:0 0}
-
 /* Card depth and pointer spotlight */
 .mx-tilt{transform-style:preserve-3d;backface-visibility:hidden;will-change:transform;transition:transform .38s var(--mx-ease),box-shadow .38s var(--mx-ease),border-color .38s}
 .mx-tilt.mx-tilting{transform:perspective(1150px) rotateX(var(--mx-rx,0deg)) rotateY(var(--mx-ry,0deg)) translateY(var(--mx-lift,-7px)) scale(1.008)!important}
@@ -119,18 +114,15 @@ body{isolation:isolate}
 .mx-tilt.mx-tilting{border-color:rgba(54,190,169,.42)}
 .mx-tilt.mx-tilting .card-icon,.mx-tilt.mx-tilting .step-node,.mx-tilt.mx-tilting .leader-initial{transform:translateZ(18px)}
 .card-icon,.step-node,.leader-initial{transition:transform .4s var(--mx-ease)}
-
 /* Kinetic headline words */
 .mx-kinetic-title .mx-word{display:inline-block;opacity:0;transform:translate3d(0,26px,0) rotate(1.2deg);filter:blur(4px);transition:opacity .8s ease,transform .95s var(--mx-ease),filter .85s var(--mx-ease);transition-delay:calc(var(--mx-word-index,0)*34ms);will-change:transform,opacity}
 .mx-kinetic-title.mx-title-visible .mx-word{opacity:1;transform:translate3d(0,0,0) rotate(0);filter:blur(0)}
-
 /* Scroll choreography and staggered sequences */
 body.mx-enhanced .mx-scroll-reveal{opacity:0;transform:translate3d(0,28px,0);filter:blur(2px);transition:opacity .85s var(--mx-ease),transform .95s var(--mx-ease),filter .85s var(--mx-ease)}
 body.mx-enhanced .mx-scroll-reveal.mx-visible{opacity:1;transform:translate3d(0,0,0);filter:blur(0)}
 .mx-stagger-parent:not(.mx-stagger-visible)> .mx-stagger-child{opacity:0;transform:translateY(22px)}
 .mx-stagger-child{transition:opacity .72s var(--mx-ease),transform .85s var(--mx-ease);transition-delay:calc(var(--mx-stagger-index,0)*72ms)}
 .mx-stagger-parent.mx-stagger-visible>.mx-stagger-child{opacity:1;transform:translateY(0)}
-
 /* Mivick's motion signature: light sweep, nav underline, ambient section fields */
 .nav-links a{position:relative}
 .nav-links a:not(.nav-cta):after{content:"";position:absolute;left:0;right:100%;bottom:-7px;height:1px;background:linear-gradient(90deg,#4bcbb6,#a2f4e4);transition:right .4s var(--mx-ease)}
@@ -148,14 +140,12 @@ body.mx-enhanced .mx-scroll-reveal.mx-visible{opacity:1;transform:translate3d(0,
 .hero-scene .orbit-ring{filter:drop-shadow(0 0 8px rgba(66,202,181,.12))}
 .dark-orbit{animation:mx-orbit-drift 28s linear infinite}
 @keyframes mx-orbit-drift{to{rotate:360deg}}
-
 /* Back-to-top utility */
 .mx-back-top{position:fixed;right:clamp(16px,3vw,36px);bottom:clamp(16px,3vw,34px);z-index:90;width:46px;height:46px;border-radius:50%;border:1px solid rgba(39,148,139,.28);background:rgba(246,255,252,.88);color:#0c5960;display:grid;place-items:center;box-shadow:0 12px 36px rgba(13,57,69,.12);backdrop-filter:blur(14px);opacity:0;visibility:hidden;transform:translateY(12px) scale(.92);transition:opacity .35s,visibility .35s,transform .45s var(--mx-ease),background .3s,color .3s;cursor:pointer}
 .mx-back-top svg{width:17px;height:17px;transition:transform .3s var(--mx-ease)}
 .mx-back-top:hover{background:#0c3342;color:#9bf0df;transform:translateY(-3px) scale(1.04);box-shadow:0 17px 42px rgba(13,57,69,.2)}
 .mx-back-top:hover svg{transform:translateY(-3px)}
 .mx-back-top.is-visible{opacity:1;visibility:visible;transform:translateY(0) scale(1)}
-
 /* Focus and usability */
 a:focus-visible,button:focus-visible,[role=button]:focus-visible{outline:2px solid #30b9a8;outline-offset:4px}
 .mx-page-transition,.mx-loader{contain:layout paint}
@@ -173,8 +163,6 @@ a:focus-visible,button:focus-visible,[role=button]:focus-visible{outline:2px sol
  body.mx-enhanced .mx-scroll-reveal,.mx-stagger-parent:not(.mx-stagger-visible)>.mx-stagger-child{opacity:1!important;transform:none!important;filter:none!important;transition:none!important}
  .mx-tilt,.mx-tilt.mx-tilting{transform:none!important;transition:none!important}
 }
-
-
 /* Launch refinements: inquiry panel, page ambience, accessible controls, 404 scene */
 .mx-inquiry-section{position:relative;overflow:hidden}
 .mx-inquiry-section:before{content:"";position:absolute;left:-12%;top:8%;width:460px;height:460px;border-radius:50%;background:radial-gradient(circle,rgba(78,205,184,.12),transparent 68%);filter:blur(8px);pointer-events:none}
@@ -267,7 +255,6 @@ const body=document.body,root=document.documentElement;
 const reduced=window.matchMedia('(prefers-reduced-motion: reduce)').matches;
 const fine=window.matchMedia('(hover: hover) and (pointer: fine)').matches;
 body.classList.add('mx-enhanced');
-
 // 01 — Universal branded loader. Each page displays it on first load and direct entry.
 const loader=document.querySelector('.mx-loader');
 let loaderStart=performance.now();
@@ -307,13 +294,11 @@ if(curtain&&!reduced){
   setTimeout(()=>location.assign(url.href),620);
  });
 }
-
 // 03 — Active route in navigation, independent of how the page was entered.
 const currentFile=(location.pathname.split('/').pop()||'index.html').toLowerCase();
 document.querySelectorAll('.nav-links a[href]').forEach(a=>{
  try{const u=new URL(a.getAttribute('href'),location.href);if(u.origin===location.origin&&u.pathname.split('/').pop().toLowerCase()===currentFile){a.classList.add('mx-current');a.setAttribute('aria-current','page')}}catch{}
 });
-
 // 04 — Custom cursor with three levels of inertia and contextual labels.
 if(fine&&!reduced){
  const cursor=document.querySelector('.mx-cursor');
@@ -338,7 +323,6 @@ if(fine&&!reduced){
   document.documentElement.classList.add('mx-cursor-enabled');
  }
 }
-
 // 05 — Small, damped magnetic pull on primary controls; never on touch devices.
 if(fine&&!reduced){
  document.querySelectorAll('.btn,.nav-cta,.menu-toggle,.text-link').forEach(el=>{
@@ -347,7 +331,6 @@ if(fine&&!reduced){
   el.addEventListener('pointerleave',()=>{el.style.setProperty('--mx-mag-x','0px');el.style.setProperty('--mx-mag-y','0px')});
  });
 }
-
 // 06 — Tilt + spotlight on contained content cards, not the whole layout.
 if(fine&&!reduced){
  document.querySelectorAll('.feature-card,.price-card,.content-card,.principle,.process-step,.leader-card,.contact-card').forEach(card=>{
@@ -358,7 +341,6 @@ if(fine&&!reduced){
   card.addEventListener('pointerleave',()=>{card.classList.remove('mx-tilting');card.style.setProperty('--mx-rx','0deg');card.style.setProperty('--mx-ry','0deg')});
  });
 }
-
 // 07 — Kinetic word-by-word headline reveal, with an accessible text equivalent.
 if(!reduced){
  document.querySelectorAll('main h1,main h2.section-title').forEach(heading=>{
@@ -368,7 +350,6 @@ if(!reduced){
   nodes.forEach(node=>{const fragment=document.createDocumentFragment();const tokens=node.nodeValue.split(/(\s+)/);tokens.forEach(token=>{if(!token)return;if(/^\s+$/.test(token)){fragment.append(document.createTextNode(token));return}const span=document.createElement('span');span.className='mx-word';span.style.setProperty('--mx-word-index',index++);span.setAttribute('aria-hidden','true');span.textContent=token;fragment.append(span)});node.parentNode.replaceChild(fragment,node)});
  });
 }
-
 // 08 — Scroll reveals for section content that was not already animated in 1.9.
 const scrollTargets=[];
 document.querySelectorAll('main section:not(.hero) .container > *').forEach(el=>{
@@ -381,7 +362,6 @@ if('IntersectionObserver'in window&&!reduced){
  [...scrollTargets,...kineticTitles].forEach(el=>io.observe(el));
  setTimeout(()=>{[...scrollTargets].forEach(el=>el.classList.add('mx-visible'));kineticTitles.forEach(el=>el.classList.add('mx-title-visible'))},8000);
 }else{scrollTargets.forEach(el=>el.classList.add('mx-visible'));kineticTitles.forEach(el=>el.classList.add('mx-title-visible'))}
-
 // 09 — Staggered, sequenced entry for grids and grouped content.
 if(!reduced){
  document.querySelectorAll('.card-grid,.pricing-grid,.process-grid,.leader-grid,.content-grid,.stat-row,.footer-grid').forEach(grid=>{
@@ -390,7 +370,6 @@ if(!reduced){
   if('IntersectionObserver'in window){const observer=new IntersectionObserver(entries=>entries.forEach(entry=>{if(entry.isIntersecting){grid.classList.add('mx-stagger-visible');observer.disconnect()}}),{threshold:.06});observer.observe(grid)}else grid.classList.add('mx-stagger-visible');
  });
 }
-
 // 10 — Pointer-led depth on the main orbital hero scene.
 const heroScene=document.querySelector('.hero-scene');
 if(heroScene&&fine&&!reduced){
@@ -398,25 +377,20 @@ if(heroScene&&fine&&!reduced){
  heroScene.addEventListener('pointermove',event=>{const r=heroScene.getBoundingClientRect(),x=(event.clientX-r.left)/r.width-.5,y=(event.clientY-r.top)/r.height-.5;last={x,y};if(frame)return;frame=requestAnimationFrame(()=>{frame=0;if(!last)return;heroScene.style.setProperty('--mx-scene-x',`${(last.x*12).toFixed(1)}px`);heroScene.style.setProperty('--mx-scene-y',`${(last.y*10).toFixed(1)}px`);heroScene.style.setProperty('--mx-core-x',`${(last.x*8).toFixed(1)}px`);heroScene.style.setProperty('--mx-core-y',`${(last.y*7).toFixed(1)}px`)})});
  heroScene.addEventListener('pointerleave',()=>{heroScene.style.setProperty('--mx-scene-x','0px');heroScene.style.setProperty('--mx-scene-y','0px');heroScene.style.setProperty('--mx-core-x','0px');heroScene.style.setProperty('--mx-core-y','0px')});
 }
-
 // 11 — Scroll progress and back-to-top; one rAF update per frame.
 const progress=document.querySelector('.mx-scroll-progress i'),topButton=document.querySelector('.mx-back-top');let scrollFrame=0;
 const updateScrollUI=()=>{scrollFrame=0;const max=Math.max(1,document.documentElement.scrollHeight-window.innerHeight),ratio=Math.min(1,Math.max(0,window.scrollY/max));if(progress)progress.style.transform=`scaleX(${ratio})`;if(topButton)topButton.classList.toggle('is-visible',window.scrollY>Math.max(320,window.innerHeight*.55))};
 window.addEventListener('scroll',()=>{if(!scrollFrame)scrollFrame=requestAnimationFrame(updateScrollUI)},{passive:true});window.addEventListener('resize',updateScrollUI,{passive:true});updateScrollUI();
 if(topButton)topButton.addEventListener('click',()=>window.scrollTo({top:0,behavior:reduced?'auto':'smooth'}));
-
 // 12 — Add a refined image reveal to non-brand imagery if future pages include it.
 document.querySelectorAll('main img').forEach(img=>{if(!img.closest('a')&&!img.classList.contains('mx-no-reveal'))img.classList.add('mx-image-reveal')});
 const imageRevealTargets=[...document.querySelectorAll('.mx-image-reveal')];
 if('IntersectionObserver'in window&&!reduced){const imageObserver=new IntersectionObserver(entries=>entries.forEach(entry=>{if(entry.isIntersecting){entry.target.classList.add('mx-image-visible');imageObserver.unobserve(entry.target)}}),{threshold:.12});imageRevealTargets.forEach(img=>imageObserver.observe(img));setTimeout(()=>imageRevealTargets.forEach(img=>img.classList.add('mx-image-visible')),8000)}else imageRevealTargets.forEach(img=>img.classList.add('mx-image-visible'));
-
 // Keep the mobile menu functional and close it after page navigation/selection.
 const menu=document.querySelector('.menu-toggle'),links=document.querySelector('.nav-links');
 if(menu&&links){menu.setAttribute('aria-controls',menu.getAttribute('aria-controls')||'site-navigation');links.id=links.id||'site-navigation';menu.addEventListener('click',()=>{const open=links.classList.contains('open');menu.setAttribute('aria-expanded',String(open))});links.querySelectorAll('a').forEach(a=>a.addEventListener('click',()=>{links.classList.remove('open');menu.setAttribute('aria-expanded','false')}))}
-
 // Clear transitions if the browser restores a page from its back-forward cache.
 window.addEventListener('pageshow',event=>{if(event.persisted){curtain?.classList.remove('is-active');body.classList.remove('mx-navigating')}});
-
 // 13 — Transparent inquiry preparation. No server-side submission or storage.
 document.querySelectorAll('[data-mx-inquiry]').forEach(form=>form.addEventListener('submit',event=>{
  event.preventDefault();if(!form.reportValidity())return;
@@ -426,7 +400,6 @@ document.querySelectorAll('[data-mx-inquiry]').forEach(form=>form.addEventListen
  const status=form.querySelector('.mx-inquiry-status');if(status){status.textContent='Your email app should open with a prepared draft. Review the details and send it from your email app. ';const retry=document.createElement('a');retry.href=mailto;retry.className='mx-draft-link';retry.textContent='Open the prepared email';status.append(retry);}
  window.location.href=mailto;
 }));
-
 })();
 </script>
 </body></html>
