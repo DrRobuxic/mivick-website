@@ -1,22 +1,36 @@
-MIVICK VERSION 1.12 — SIGNATURE MOTION EDITION
+MIVICK VERSION 1.13 — WEBSITE PACKAGE
 
-UPLOAD CONTENTS
-Upload the nine HTML files (including 404.html), sitemap.xml, and robots.txt directly into the root of the GitHub Pages repository. Do not upload this README or the ZIP itself. Commit to main.
+Files to upload to the repository root:
+- index.html
+- about.html
+- approach.html
+- capabilities.html
+- contact.html
+- leadership.html
+- pricing.html
+- services.html
+- 404.html
+- partnership.html (legacy redirect to services.html)
+- sitemap.xml
+- robots.txt
 
-PAGES
-index.html, about.html, approach.html, capabilities.html, contact.html, leadership.html, partnership.html, pricing.html, 404.html
+Important GitHub Pages steps:
+1. Extract this ZIP.
+2. Upload all listed files directly to the repository root.
+3. Replace the old partnership.html page with the included redirect file.
+4. Remove any older obsolete files or duplicate assets not used by this package.
+5. Commit to main and confirm the Pages deployment succeeds.
 
-VERSION 1.12 NOTES
-- Consolidated to one fixed-position custom cursor. The cursor uses clientX/clientY viewport coordinates directly; it does not mix page coordinates with viewport coordinates and remains accurate while scrolling. Native input cursors and touch behavior are preserved.
-- Removed duplicate legacy cursor markup/initializers and duplicate V1.11 motion scripts.
-- Removed two duplicate Systems Studio sections from the homepage; exactly one interactive demo remains.
-- Added a signature motif to every subpage hero and a branded signature rail across the site.
-- Added page-specific cross-navigation cards to encourage exploration of all site sections.
-- Kept the interactive Systems Studio and guided solution finder. All sample workflows and portfolio items are demonstrations, not live client integrations or claims.
-- Contact: AliNoor only, alinoor@mivick.com. The inquiry form prepares an email draft; it does not submit to a backend.
-- Leadership email addresses: alinoor@mivick.com, yogesh@mivick.com, youyi@mivick.com.
-- No telephone number or tel: links are included.
-- Reduced-motion preferences and touch devices are supported.
+Published prices retained from the previous plans:
+- Standard (choose Software OR Website): $500 one-time + $50/month.
+- Duo (Website + Software): $1,000 one-time + $100/month.
+- Ultra (whole-company digital infrastructure): $5,000 one-time + $500/month.
 
-PUBLISHING
-Extract the ZIP, upload the files directly into the repository root, and commit to main. Keep Version 1.11 as a backup until the published website has been reviewed on desktop and mobile.
+Update policy represented on the website:
+- Standard: up to five in-scope updates per subscription month.
+- Duo: up to five in-scope updates per subscription month across the package.
+- Ultra: no fixed monthly cap on update requests; new software can be requested at any time. Requests are prioritized and delivered in an agreed sequence.
+
+Contact page addresses all three founders: alinoor@mivick.com, yogesh@mivick.com, youyi@mivick.com. Leadership lists each founder's individual email.
+
+The inquiry form creates an email draft in the visitor's email application; it does not send or store submissions on a server. The Systems Studio and example interfaces are illustrative demonstrations, not deployed client systems.
