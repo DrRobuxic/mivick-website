@@ -1,4 +1,4 @@
-MIVICK VERSION 1.13 — WEBSITE PACKAGE
+MIVICK VERSION 1.14 — WEBSITE PACKAGE
 
 Files to upload to the repository root:
 - index.html
@@ -34,3 +34,9 @@ Update policy represented on the website:
 Contact page addresses all three founders: alinoor@mivick.com, yogesh@mivick.com, youyi@mivick.com. Leadership lists each founder's individual email.
 
 The inquiry form creates an email draft in the visitor's email application; it does not send or store submissions on a server. The Systems Studio and example interfaces are illustrative demonstrations, not deployed client systems.
+
+Version 1.14 notes:
+- Standard has an in-place Software / Website tab selector on Home, Pricing, and Services.
+- Contact inquiry drafts address all three founders: alinoor@mivick.com, yogesh@mivick.com, youyi@mivick.com.
+- Motion scripts are consolidated with a fail-open reveal controller and reduced-motion support.
+- partnership.html remains only as a legacy redirect to services.html.
