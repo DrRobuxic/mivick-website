@@ -1,11 +1,11 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://mivick.com/</loc><lastmod>2026-12-09</lastmod></url>
-  <url><loc>https://mivick.com/about.html</loc><lastmod>2026-12-09</lastmod></url>
-  <url><loc>https://mivick.com/approach.html</loc><lastmod>2026-12-09</lastmod></url>
-  <url><loc>https://mivick.com/capabilities.html</loc><lastmod>2026-12-09</lastmod></url>
-  <url><loc>https://mivick.com/contact.html</loc><lastmod>2026-12-09</lastmod></url>
-  <url><loc>https://mivick.com/leadership.html</loc><lastmod>2026-12-09</lastmod></url>
-  <url><loc>https://mivick.com/partnership.html</loc><lastmod>2026-12-09</lastmod></url>
-  <url><loc>https://mivick.com/pricing.html</loc><lastmod>2026-12-09</lastmod></url>
+  <url><loc>https://mivick.com/index.html</loc></url>
+  <url><loc>https://mivick.com/about.html</loc></url>
+  <url><loc>https://mivick.com/approach.html</loc></url>
+  <url><loc>https://mivick.com/capabilities.html</loc></url>
+  <url><loc>https://mivick.com/contact.html</loc></url>
+  <url><loc>https://mivick.com/leadership.html</loc></url>
+  <url><loc>https://mivick.com/partnership.html</loc></url>
+  <url><loc>https://mivick.com/pricing.html</loc></url>
 </urlset>
