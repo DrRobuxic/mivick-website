@@ -1,42 +1,32 @@
-MIVICK VERSION 1.14 — WEBSITE PACKAGE
+MIVICK WEBSITE — CLEAN URL UPDATE
 
-Files to upload to the repository root:
-- index.html
-- about.html
-- approach.html
-- capabilities.html
-- contact.html
-- leadership.html
-- pricing.html
-- services.html
-- 404.html
-- partnership.html (legacy redirect to services.html)
-- sitemap.xml
-- robots.txt
+The site now uses directory-based canonical routes for public pages:
+- /
+- /about/
+- /approach/
+- /capabilities/
+- /contact/
+- /faq/
+- /leadership/
+- /pricing/
+- /services/
 
-Important GitHub Pages steps:
-1. Extract this ZIP.
-2. Upload all listed files directly to the repository root.
-3. Replace the old partnership.html page with the included redirect file.
-4. Remove any older obsolete files or duplicate assets not used by this package.
-5. Commit to main and confirm the Pages deployment succeeds.
+Each route is served by its directory's index.html. Shared CSS, JavaScript, and brand assets remain at the repository root.
 
-Published prices retained from the previous plans:
-- Standard (choose Software OR Website): $500 one-time + $50/month.
-- Duo (Website + Software): $1,000 one-time + $100/month.
-- Ultra (whole-company digital infrastructure): $5,000 one-time + $500/month.
+Compatibility:
+- Existing root-level .html page paths redirect to the matching clean route.
+- /index.html redirects to /.
+- /partnership.html redirects to /services/.
 
-Update policy represented on the website:
-- Standard: up to five in-scope updates per subscription month.
-- Duo: up to five in-scope updates per subscription month across the package.
-- Ultra: no fixed monthly cap on update requests; new software can be requested at any time. Requests are prioritized and delivered in an agreed sequence.
+Navigation updates:
+- Added a visible Home link.
+- Current-page navigation state supports clean routes and uses aria-current.
+- Mobile navigation closes after selection, outside click, or Escape.
+- Improved keyboard focus visibility and mobile-menu scrolling.
 
-Contact page addresses all three founders: alinoor@mivick.com, yogesh@mivick.com, youyi@mivick.com. Leadership lists each founder's individual email.
+Deployment:
+1. Upload the repository contents to the GitHub Pages repository root.
+2. Commit and push to the configured Pages branch.
+3. Test the clean routes and legacy redirects after deployment.
 
-The inquiry form creates an email draft in the visitor's email application; it does not send or store submissions on a server. The Systems Studio and example interfaces are illustrative demonstrations, not deployed client systems.
-
-Version 1.14 notes:
-- Standard has an in-place Software / Website tab selector on Home, Pricing, and Services.
-- Contact inquiry drafts address all three founders: alinoor@mivick.com, yogesh@mivick.com, youyi@mivick.com.
-- Motion scripts are consolidated with a fail-open reveal controller and reduced-motion support.
-- partnership.html remains only as a legacy redirect to services.html.
+All existing page content, shared assets, and version history files included in this archive are retained.
